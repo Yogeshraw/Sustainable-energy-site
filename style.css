@@ -208,71 +208,6 @@ h2 span {
 }
 
 
-/* SUN */
-
-.sun-animation {
-  width: 420px;
-  height: 420px;
-
-  position: relative;
-
-  display: flex;
-  justify-content: center;
-  align-items: center;
-}
-
-
-.sun {
-  width: 170px;
-  height: 170px;
-
-  display: flex;
-  align-items: center;
-  justify-content: center;
-
-  font-size: 90px;
-
-  background: #fff5bf;
-  border-radius: 50%;
-
-  box-shadow:
-    0 0 0 30px rgba(255, 216, 80, .12),
-    0 0 0 65px rgba(255, 216, 80, .07);
-}
-
-
-.orbit {
-  position: absolute;
-
-  width: 310px;
-  height: 310px;
-
-  border: 1px dashed #a6c7b3;
-  border-radius: 50%;
-
-  animation: rotate 15s linear infinite;
-}
-
-
-.orbit2 {
-  width: 390px;
-  height: 390px;
-
-  animation-duration: 22s;
-  animation-direction: reverse;
-}
-
-
-@keyframes rotate {
-  from {
-    transform: rotate(0deg);
-  }
-
-  to {
-    transform: rotate(360deg);
-  }
-}
-
 
 /* INTRO */
 
@@ -416,11 +351,6 @@ h2 span {
 
 /* SOLAR */
 
-.solar-hero {
-  background:
-    radial-gradient(circle at 80% 30%, #fff0a7, transparent 20%),
-    linear-gradient(120deg, #f1faf4, #ffffff);
-}
 
 
 .content-section {
@@ -492,9 +422,7 @@ h2 span {
   align-items: center;
   justify-content: center;
 
-  background:
-    linear-gradient(#ccead7 1px, transparent 1px),
-    linear-gradient(90deg, #ccead7 1px, transparent 1px);
+ 
 
   background-size: 35px 35px;
 
@@ -625,11 +553,7 @@ h2 span {
 
 /* WIND */
 
-.wind-hero {
-  background:
-    linear-gradient(120deg, #eef9f5, #fff),
-    #fff;
-}
+
 
 
 .turbine {
@@ -842,11 +766,7 @@ h2 span {
 
 /* LIFESTYLE */
 
-.lifestyle-hero {
-  background:
-    radial-gradient(circle at 85% 40%, #c8edb4, transparent 25%),
-    #f2faf2;
-}
+
 
 
 .blog-grid {
